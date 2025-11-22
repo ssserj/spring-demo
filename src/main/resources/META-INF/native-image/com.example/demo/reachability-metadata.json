@@ -1,0 +1,27 @@
+{
+  "reflection": [
+    {
+      "type": "com.example.demo.service.PrototypeBean",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        },
+        {
+          "name": "setSingletonBean",
+          "parameterTypes": [
+            "com.example.demo.service.SingletonBean"
+          ]
+        }
+      ],
+      "allDeclaredConstructors": true,
+      "allPublicConstructors": true,
+      "allDeclaredFields": true,
+      "allPublicFields": true,
+      "allDeclaredMethods": true,
+      "allPublicMethods": true
+    }
+  ]
+}
